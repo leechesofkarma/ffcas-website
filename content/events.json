@@ -3,13 +3,12 @@
   "intro": "Come meet us, meet the animals, and find out how you can help.",
   "events": [
     {
-      "title": "Example event: Adoption Day",
+      "title": "Adoption Days",
       "date": "2026-12-12",
-      "time": "11:00 AM – 3:00 PM",
+      "time": "12pm-4pm",
       "location": "Add a location",
-      "description": "This is an example event. Replace it with a real one, or delete it. Past events move to the bottom of the page automatically.",
-      "image": "",
-      "link": ""
+      "description": "We are open for Tuesday-Saturday, noon-4pm! Come see our wonderful animals! ",
+      "link": "https://www.co.forsyth.nc.us/AnimalShelter/"
     }
   ]
 }
