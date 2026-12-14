@@ -6,7 +6,9 @@
       "title": "Volunteer",
       "icon": "hands",
       "text": "Walk dogs, socialize cats, help with enrichment, take adoption photos, or lend a hand at events. Every hour makes shelter life better.",
-      "button_text": "Sign up to volunteer"
+      "image": "images/IMG_8473.jpeg",
+      "button_text": "Sign up to volunteer",
+      "button_link": "https://www.signupgenius.com/go/10C0C45A9A82AA7FDC34-66051125-barks"
     },
     {
       "title": "Donate",
