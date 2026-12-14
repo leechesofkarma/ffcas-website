@@ -24,9 +24,10 @@
     {
       "title": "Adopt or foster",
       "icon": "home",
-      "text": "The best way to give an animal a second chance is to give them a home, for a lifetime or just for a while.",
+      "text": "The best way to give an animal a second chance is to give them a forever home or foster! ",
+      "image": "images/IMG_8490.jpeg",
       "button_text": "Meet the animals",
-      "button_link": "animals.html"
+      "button_link": "https://www.co.forsyth.nc.us/AnimalShelter/"
     }
   ]
 }
