@@ -4,6 +4,7 @@
   "animals": [
     {
       "name": "Mako ",
+      "photo": "images/IMG_8687.jpeg",
       "type": "Dog",
       "status": "Available",
       "age": "Adult",
@@ -12,13 +13,12 @@
       "featured": true
     },
     {
-      "name": "Mocha ",
-      "photo": "images/IMG_8491.jpeg",
+      "name": "BB",
+      "photo": "images/IMG_8688.jpeg",
       "type": "Dog",
       "status": "Available",
       "age": "Adult",
       "sex": "Female",
-      "story": "☕ Want a cup of Mocha? I know you do. 🤎🎄\n\nLook at those ears. She’s already listening for you to say, “Do you want to come home with me?”\n\nMocha is 44 pounds of sweetheart with the soul of a little old lady who’s already in her pajamas at 6 p.m. Her dream Christmas? A spot next to you on the couch, a cozy blanket, and a holiday movie she can sleep through. If you get up to refill your coffee, she’ll keep your seat warm. Possibly forever. 😂\n\nShe’s 4 years old, spayed, and good with other dogs, so your pup might get a couch buddy out of this, too. You may need a bigger blanket. 🐾\n\n💌 Think Mocha might be your girl? Fill out an adoption application today, or come meet her at Forsyth County Animal Shelter Tuesday through Saturday from noon to 4 p.m.\n\n#AdoptMocha #HomeForChristmas #ForsythCountyAnimalShelter",
       "link": "https://www.shelterluv.com/matchme/adopt/FORS/Dog",
       "featured": true
     },
